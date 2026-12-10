@@ -1,14 +1,14 @@
-import v1 from "@/assets/v1.asset.json";
-import gabriel from "@/assets/gabriel.asset.json";
-import minos from "@/assets/minos.asset.json";
-import sisyphus from "@/assets/sisyphus.asset.json";
-import maurice from "@/assets/maurice.asset.json";
-import mindflyer from "@/assets/mindflyer.asset.json";
-import filth from "@/assets/filth.asset.json";
-import galleryV2 from "@/assets/gallery-v2.asset.json";
-import galleryMindflyer from "@/assets/gallery-mindflyer.asset.json";
-import galleryMinos from "@/assets/gallery-minos.asset.json";
-import gallerySisyphus from "@/assets/gallery-sisyphus.asset.json";
+import v1 from "@/assets/v1-render.webp.asset.json";
+import gabriel from "@/assets/gabriel-render.webp.asset.json";
+import minos from "@/assets/minos-render.webp.asset.json";
+import sisyphus from "@/assets/sisyphus-render.webp.asset.json";
+import maurice from "@/assets/maurice-render.webp.asset.json";
+import mindflyer from "@/assets/mindflyer-render.webp.asset.json";
+import filth from "@/assets/filth-render.webp.asset.json";
+import galleryTowers from "@/assets/gallery-towers.webp.asset.json";
+import galleryGlide from "@/assets/gallery-glide.webp.asset.json";
+import galleryEmote from "@/assets/gallery-emote.webp.asset.json";
+import galleryPickaxe from "@/assets/gallery-pickaxe.webp.asset.json";
 
 export const characters = [
   {
@@ -77,14 +77,14 @@ export const spirits = [
   },
 ];
 export const gallery = [
-  { image: galleryV2.url, caption: "V1 (Estilo V2) enfrentando Gabriel nas Torres Tortas" },
+  { image: galleryTowers.url, caption: "V1 (Estilo V2) enfrentando Gabriel nas Torres Tortas" },
   {
-    image: galleryMindflyer.url,
+    image: galleryGlide.url,
     caption: "Jogador utilizando o elemental Mindflyer para planar sobre o mapa",
   },
   {
-    image: galleryMinos.url,
+    image: galleryEmote.url,
     caption: "Minos Prime realizando um emote com o elemental Maurice nas costas",
   },
-  { image: gallerySisyphus.url, caption: "Sisyphus Prime destruindo construções com a picareta" },
+  { image: galleryPickaxe.url, caption: "Sisyphus Prime destruindo construções com a picareta" },
 ];

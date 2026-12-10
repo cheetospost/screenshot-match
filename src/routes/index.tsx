@@ -21,11 +21,11 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
-import hero from "@/assets/hero.asset.json";
+import hero from "@/assets/hero-scene.webp.asset.json";
 import { characters, gallery, spirits } from "@/lib/crossover";
 import { getCountdown } from "@/lib/event";
 
-const title = "Fortnite × Ultrakill: O Inferno Desce à Ilha";
+const title = "Fortnite × Ultrakill: Hell is full";
 const description =
   "Conheça o crossover fictício Fortnite × Ultrakill: trajes lendários, espíritos elementais e um novo passe. Chega à Ilha em 20 de fevereiro de 2027.";
 export const Route = createFileRoute("/")({
@@ -195,9 +195,9 @@ function Index() {
             <h1 className="hero-title">
               FORTNITE <span className="title-cross">×</span> ULTRAKILL
               <span className="subtitle-line">
-                O INFERNO
+                HELL
                 <br />
-                DESCE À ILHA<span className="text-primary">.</span>
+                IS FULL<span className="text-primary">.</span>
               </span>
             </h1>
             <p className="hero-description">
