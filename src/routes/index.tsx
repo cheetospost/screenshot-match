@@ -294,7 +294,7 @@ function Index() {
               {characters.map((character, i) => (
                 <Button
                   variant="ghost"
-                  className="character-card"
+                  className="character-card block h-auto p-0 whitespace-normal"
                   key={character.name}
                   onClick={() => {
                     setSelected(i);
@@ -384,7 +384,7 @@ function Index() {
               {gallery.map((item, i) => (
                 <Button
                   variant="ghost"
-                  className="gallery-item"
+                  className="gallery-item block h-auto p-0 whitespace-normal"
                   key={item.caption}
                   onClick={() => {
                     setSelected(i);
