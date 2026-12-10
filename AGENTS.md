@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the conceptual event experience on the index route with in-page section navigation because the brief explicitly requests one landing page.
+- Keep the event release instant and countdown calculation in a browser-safe utility with fixed-date tests to avoid timing drift and negative countdowns.
+- Use project asset pointers for generated concept artwork; purchase and trailer interactions remain clearly marked fictional demonstrations without payment processing.
